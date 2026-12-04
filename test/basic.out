@@ -1,0 +1,18 @@
+Sudo version 0.1 (banix)
+usage: sudo [-n] [-i|-s] [-u user] [--] command [arg ...]
+no command: 1
+sudo: invalid option -- 'x'
+usage: sudo [-n] [-i|-s] [-u user] [--] command [arg ...]
+bad option: 1
+sudo: option requires an argument -- 'u'
+-u without user: 1
+su (banix) 0.1
+su: invalid option -- 'q'
+usage: su [-n] [-i|-s] [-u user] [--] command [arg ...]
+su bad option: 1
+elevated "a & b"
+rc 0
+rc 3
+net session: 0
+"via & su"
+rc 0

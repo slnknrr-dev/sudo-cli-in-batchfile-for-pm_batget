@@ -1,0 +1,7 @@
+*.cmd -text
+*.bat -text
+*.ps1 -text
+*.txt -text
+*.out text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
